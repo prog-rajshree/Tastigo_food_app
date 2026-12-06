@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "name": "Royal Handi",
+    "cuisine": "North Indian • Biryani",
+    "rating": "4.8",
+    "time": "25-30 min",
+    "img": "images/biryani.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Crust & Craft",
+    "cuisine": "Italian • Pizza",
+    "rating": "4.6",
+    "time": "30-35 min",
+    "img": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 3,
+    "name": "Green Bowl Co.",
+    "cuisine": "Healthy • Salads",
+    "rating": "4.7",
+    "time": "20-25 min",
+    "img": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 4,
+    "name": "Wok This Way",
+    "cuisine": "Chinese • Asian",
+    "rating": "4.6",
+    "time": "15-20 min",
+    "img": "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 5,
+    "name": "Burger District",
+    "cuisine": "Fast Food • Burgers",
+    "rating": "4.5",
+    "time": "15-20 min",
+    "img": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 6,
+    "name": "Sugar Cloud",
+    "cuisine": "Desserts • Bakery",
+    "rating": "4.9",
+    "time": "20-25 min",
+    "img": "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 7,
+    "name": "South Street",
+    "cuisine": "South Indian • Dosa",
+    "rating": "4.7",
+    "time": "15-20 min",
+    "img": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 8,
+    "name": "Punjab Junction",
+    "cuisine": "North Indian • Punjabi",
+    "rating": "4.8",
+    "time": "25-30 min",
+    "img": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 9,
+    "name": "Tandoor Tales",
+    "cuisine": "North Indian • Tandoor",
+    "rating": "4.6",
+    "time": "25-30 min",
+    "img": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 10,
+    "name": "Pasta Piazza",
+    "cuisine": "Italian • Pasta",
+    "rating": "4.5",
+    "time": "25-30 min",
+    "img": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 11,
+    "name": "Chai & Co.",
+    "cuisine": "Cafe • Snacks",
+    "rating": "4.6",
+    "time": "15-20 min",
+    "img": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 12,
+    "name": "Coastal Curry",
+    "cuisine": "South Indian • Coastal",
+    "rating": "4.7",
+    "time": "30-35 min",
+    "img": "https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 13,
+    "name": "Rolls Republic",
+    "cuisine": "Fast Food • Rolls",
+    "rating": "4.4",
+    "time": "15-20 min",
+    "img": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 14,
+    "name": "The Biryani House",
+    "cuisine": "Biryani • Mughlai",
+    "rating": "4.8",
+    "time": "25-35 min",
+    "img": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 15,
+    "name": "Dilli Tadka",
+    "cuisine": "North Indian • Street Food",
+    "rating": "4.5",
+    "time": "20-25 min",
+    "img": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 16,
+    "name": "Sushi Sakura",
+    "cuisine": "Japanese • Asian",
+    "rating": "4.7",
+    "time": "30-35 min",
+    "img": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 17,
+    "name": "The Healthy Fork",
+    "cuisine": "Healthy • Bowls",
+    "rating": "4.6",
+    "time": "15-20 min",
+    "img": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 18,
+    "name": "Frost & Whisk",
+    "cuisine": "Desserts • Ice Cream",
+    "rating": "4.8",
+    "time": "15-20 min",
+    "img": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80"
+  }
+]

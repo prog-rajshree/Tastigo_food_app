@@ -1,0 +1,1088 @@
+[
+  {
+    "id": 1,
+    "name": "Chicken Biryani",
+    "restaurant": "Royal Handi",
+    "restaurantId": 1,
+    "cuisine": "North Indian",
+    "price": 249,
+    "rating": 4.8,
+    "time": "25-30 min",
+    "moods": [
+      "comfort",
+      "spicy",
+      "party"
+    ],
+    "diet": "nonveg",
+    "tags": [
+      "Best Seller"
+    ],
+    "img": "images/Chicken-Biryani.jpg",
+    "desc": "Fragrant basmati rice, tender chicken and aromatic spices slow-cooked for a rich and satisfying meal."
+  },
+  {
+    "id": 2,
+    "name": "Paneer Butter Masala",
+    "restaurant": "Royal Handi",
+    "restaurantId": 1,
+    "cuisine": "North Indian",
+    "price": 219,
+    "rating": 4.7,
+    "time": "25-30 min",
+    "moods": [
+      "comfort",
+      "spicy"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Popular"
+    ],
+    "img": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=900&q=85",
+    "desc": "Soft paneer cubes cooked in a creamy tomato gravy with Indian spices."
+  },
+  {
+    "id": 3,
+    "name": "Tandoori Chicken",
+    "restaurant": "Royal Handi",
+    "restaurantId": 1,
+    "cuisine": "North Indian",
+    "price": 289,
+    "rating": 4.6,
+    "time": "30-35 min",
+    "moods": [
+      "spicy",
+      "party"
+    ],
+    "diet": "nonveg",
+    "tags": [
+      "Chef Special"
+    ],
+    "img": "images/tandoori-chicken.jpg",
+    "desc": "Juicy chicken marinated in yoghurt and spices and roasted until smoky."
+  },
+  {
+    "id": 4,
+    "name": "Margherita Pizza",
+    "restaurant": "Crust & Craft",
+    "restaurantId": 2,
+    "cuisine": "Italian",
+    "price": 299,
+    "rating": 4.5,
+    "time": "25-30 min",
+    "moods": [
+      "comfort",
+      "quick"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Classic"
+    ],
+    "img": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=85",
+    "desc": "Classic pizza topped with tomato, mozzarella, basil and olive oil."
+  },
+  {
+    "id": 5,
+    "name": "Truffle Mushroom Pizza",
+    "restaurant": "Crust & Craft",
+    "restaurantId": 2,
+    "cuisine": "Italian",
+    "price": 399,
+    "rating": 4.6,
+    "time": "30-35 min",
+    "moods": [
+      "comfort",
+      "party"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Chef Special"
+    ],
+    "img": "https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=900&q=85",
+    "desc": "Mushrooms, mozzarella and a delicate truffle finish on an artisan base."
+  },
+  {
+    "id": 6,
+    "name": "Creamy Alfredo Pasta",
+    "restaurant": "Crust & Craft",
+    "restaurantId": 2,
+    "cuisine": "Italian",
+    "price": 329,
+    "rating": 4.6,
+    "time": "25-30 min",
+    "moods": [
+      "comfort"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Creamy"
+    ],
+    "img": "images/alfredo-pasta.jpg",
+    "desc": "Silky Alfredo sauce, herbs and parmesan tossed with pasta."
+  },
+  {
+    "id": 7,
+    "name": "Paneer Tikka Bowl",
+    "restaurant": "Green Bowl Co.",
+    "restaurantId": 3,
+    "cuisine": "North Indian",
+    "price": 199,
+    "rating": 4.7,
+    "time": "20-25 min",
+    "moods": [
+      "healthy",
+      "comfort",
+      "quick"
+    ],
+    "diet": "veg",
+    "tags": [
+      "High Protein"
+    ],
+    "img": "images/paneer_tikka.jpg",
+    "desc": "Smoky paneer, colourful vegetables, rice and refreshing mint dressing."
+  },
+  {
+    "id": 8,
+    "name": "Berry Protein Smoothie",
+    "restaurant": "Green Bowl Co.",
+    "restaurantId": 3,
+    "cuisine": "Healthy",
+    "price": 219,
+    "rating": 4.6,
+    "time": "10-15 min",
+    "moods": [
+      "healthy",
+      "quick"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Fresh"
+    ],
+    "img": "images/berry-smoothie.jpg",
+    "desc": "Refreshing berries, banana, yoghurt and seeds blended together."
+  },
+  {
+    "id": 9,
+    "name": "Garden Salad Bowl",
+    "restaurant": "Green Bowl Co.",
+    "restaurantId": 3,
+    "cuisine": "Healthy",
+    "price": 189,
+    "rating": 4.7,
+    "time": "10-15 min",
+    "moods": [
+      "healthy",
+      "quick"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Fresh"
+    ],
+    "img": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=85",
+    "desc": "Fresh vegetables, greens, seeds and a light house dressing."
+  },
+  {
+    "id": 10,
+    "name": "Hakka Veg Noodles",
+    "restaurant": "Wok This Way",
+    "restaurantId": 4,
+    "cuisine": "Chinese",
+    "price": 169,
+    "rating": 4.4,
+    "time": "15-20 min",
+    "moods": [
+      "quick",
+      "comfort"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Value Pick"
+    ],
+    "img": "https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?auto=format&fit=crop&w=900&q=85",
+    "desc": "Wok-tossed noodles with crunchy vegetables and savoury sauce."
+  },
+  {
+    "id": 11,
+    "name": "Chicken Momos",
+    "restaurant": "Wok This Way",
+    "restaurantId": 4,
+    "cuisine": "Chinese",
+    "price": 159,
+    "rating": 4.6,
+    "time": "15-20 min",
+    "moods": [
+      "spicy",
+      "quick",
+      "party"
+    ],
+    "diet": "nonveg",
+    "tags": [
+      "Crowd Favourite"
+    ],
+    "img": "https://images.unsplash.com/photo-1625220194771-7ebdea0b70b9?auto=format&fit=crop&w=900&q=85",
+    "desc": "Juicy steamed dumplings served with chilli-garlic dip."
+  },
+  {
+    "id": 12,
+    "name": "Schezwan Fried Rice",
+    "restaurant": "Wok This Way",
+    "restaurantId": 4,
+    "cuisine": "Chinese",
+    "price": 199,
+    "rating": 4.5,
+    "time": "15-20 min",
+    "moods": [
+      "spicy",
+      "quick"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Spicy"
+    ],
+    "img": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=900&q=85",
+    "desc": "Wok-fried rice tossed with vegetables and bold Schezwan sauce."
+  },
+  {
+    "id": 13,
+    "name": "Fiery Chicken Burger",
+    "restaurant": "Burger District",
+    "restaurantId": 5,
+    "cuisine": "Fast Food",
+    "price": 229,
+    "rating": 4.5,
+    "time": "15-20 min",
+    "moods": [
+      "spicy",
+      "quick"
+    ],
+    "diet": "nonveg",
+    "tags": [
+      "Hot Pick"
+    ],
+    "img": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85",
+    "desc": "Crispy chicken, spicy sauce, lettuce and cheese in a toasted bun."
+  },
+  {
+    "id": 14,
+    "name": "Crispy Veg Burger",
+    "restaurant": "Burger District",
+    "restaurantId": 5,
+    "cuisine": "Fast Food",
+    "price": 179,
+    "rating": 4.4,
+    "time": "15-20 min",
+    "moods": [
+      "quick",
+      "comfort"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Value Pick"
+    ],
+    "img": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=85",
+    "desc": "Crispy vegetable patty with lettuce, cheese and signature sauce."
+  },
+  {
+    "id": 15,
+    "name": "Loaded French Fries",
+    "restaurant": "Burger District",
+    "restaurantId": 5,
+    "cuisine": "Fast Food",
+    "price": 149,
+    "rating": 4.5,
+    "time": "10-15 min",
+    "moods": [
+      "quick",
+      "party"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Bestseller"
+    ],
+    "img": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=900&q=85",
+    "desc": "Crispy fries topped with cheese, herbs and creamy sauce."
+  },
+  {
+    "id": 16,
+    "name": "Mango Cheesecake",
+    "restaurant": "Sugar Cloud",
+    "restaurantId": 6,
+    "cuisine": "Desserts",
+    "price": 179,
+    "rating": 4.9,
+    "time": "20-25 min",
+    "moods": [
+      "sweet"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Trending"
+    ],
+    "img": "images/mango_cheesecake.jpg",
+    "desc": "Silky cheesecake topped with mango compote and biscuit crumble."
+  },
+  {
+    "id": 17,
+    "name": "Chocolate Lava Cake",
+    "restaurant": "Sugar Cloud",
+    "restaurantId": 6,
+    "cuisine": "Desserts",
+    "price": 149,
+    "rating": 4.8,
+    "time": "20-25 min",
+    "moods": [
+      "sweet",
+      "comfort"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Must Try"
+    ],
+    "img": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=85",
+    "desc": "Warm chocolate cake with a rich molten centre."
+  },
+  {
+    "id": 18,
+    "name": "Strawberry Sundae",
+    "restaurant": "Sugar Cloud",
+    "restaurantId": 6,
+    "cuisine": "Desserts",
+    "price": 159,
+    "rating": 4.7,
+    "time": "15-20 min",
+    "moods": [
+      "sweet",
+      "party"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Sweet Pick"
+    ],
+    "img": "images/strawberry-sundae.jpg",
+    "desc": "Creamy vanilla ice cream with strawberry sauce and toppings."
+  },
+  {
+    "id": 19,
+    "name": "Masala Dosa",
+    "restaurant": "South Street",
+    "restaurantId": 7,
+    "cuisine": "South Indian",
+    "price": 129,
+    "rating": 4.7,
+    "time": "15-20 min",
+    "moods": [
+      "comfort",
+      "quick",
+      "healthy"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Budget Pick"
+    ],
+    "img": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=900&q=85",
+    "desc": "Crispy dosa filled with spiced potato and served with chutneys."
+  },
+  {
+    "id": 20,
+    "name": "Idli Sambar",
+    "restaurant": "South Street",
+    "restaurantId": 7,
+    "cuisine": "South Indian",
+    "price": 99,
+    "rating": 4.6,
+    "time": "10-15 min",
+    "moods": [
+      "healthy",
+      "quick",
+      "comfort"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Budget Pick"
+    ],
+    "img": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=900&q=85",
+    "desc": "Soft steamed idlis served with warm sambar and coconut chutney."
+  },
+  {
+    "id": 21,
+    "name": "Medu Vada",
+    "restaurant": "South Street",
+    "restaurantId": 7,
+    "cuisine": "South Indian",
+    "price": 119,
+    "rating": 4.5,
+    "time": "15-20 min",
+    "moods": [
+      "quick",
+      "comfort"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Crispy"
+    ],
+    "img": "https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=900&q=85",
+    "desc": "Crispy lentil fritters served with sambar and chutney."
+  },
+  {
+    "id": 22,
+    "name": "Butter Chicken Combo",
+    "restaurant": "Punjab Junction",
+    "restaurantId": 8,
+    "cuisine": "North Indian",
+    "price": 329,
+    "rating": 4.8,
+    "time": "25-30 min",
+    "moods": [
+      "comfort",
+      "spicy"
+    ],
+    "diet": "nonveg",
+    "tags": [
+      "Popular"
+    ],
+    "img": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=85",
+    "desc": "Creamy butter chicken served with naan and basmati rice."
+  },
+  {
+    "id": 23,
+    "name": "Dal Makhani",
+    "restaurant": "Punjab Junction",
+    "restaurantId": 8,
+    "cuisine": "North Indian",
+    "price": 199,
+    "rating": 4.7,
+    "time": "25-30 min",
+    "moods": [
+      "comfort"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Classic"
+    ],
+    "img": "images/dalmakhani.jpg",
+    "desc": "Slow-cooked black lentils finished with butter and spices."
+  },
+  {
+    "id": 24,
+    "name": "Amritsari Fish",
+    "restaurant": "Punjab Junction",
+    "restaurantId": 8,
+    "cuisine": "North Indian",
+    "price": 299,
+    "rating": 4.6,
+    "time": "30-35 min",
+    "moods": [
+      "spicy",
+      "party"
+    ],
+    "diet": "nonveg",
+    "tags": [
+      "Special"
+    ],
+    "img": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=900&q=85",
+    "desc": "Crispy spiced fish inspired by classic Amritsari street food."
+  },
+  {
+    "id": 25,
+    "name": "Paneer Tikka",
+    "restaurant": "Tandoor Tales",
+    "restaurantId": 9,
+    "cuisine": "North Indian",
+    "price": 249,
+    "rating": 4.6,
+    "time": "25-30 min",
+    "moods": [
+      "spicy",
+      "party"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Popular"
+    ],
+    "img": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=900&q=85",
+    "desc": "Char-grilled paneer with peppers, onions and smoky spices."
+  },
+  {
+    "id": 26,
+    "name": "Butter Naan",
+    "restaurant": "Tandoor Tales",
+    "restaurantId": 9,
+    "cuisine": "North Indian",
+    "price": 59,
+    "rating": 4.8,
+    "time": "15-20 min",
+    "moods": [
+      "comfort",
+      "quick"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Budget Pick"
+    ],
+    "img": "images/butter-naan.jpg",
+    "desc": "Soft tandoor-baked naan brushed with butter."
+  },
+  {
+    "id": 27,
+    "name": "Chicken Seekh Kebab",
+    "restaurant": "Tandoor Tales",
+    "restaurantId": 9,
+    "cuisine": "North Indian",
+    "price": 279,
+    "rating": 4.7,
+    "time": "25-30 min",
+    "moods": [
+      "spicy",
+      "party"
+    ],
+    "diet": "nonveg",
+    "tags": [
+      "Grill Special"
+    ],
+    "img": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=900&q=85",
+    "desc": "Juicy minced chicken kebabs grilled with herbs and spices."
+  },
+  {
+    "id": 28,
+    "name": "Penne Arrabbiata",
+    "restaurant": "Pasta Piazza",
+    "restaurantId": 10,
+    "cuisine": "Italian",
+    "price": 289,
+    "rating": 4.5,
+    "time": "25-30 min",
+    "moods": [
+      "spicy",
+      "comfort"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Spicy"
+    ],
+    "img": "images/penne-arrabbiata.jpg",
+    "desc": "Penne pasta in a tomato and chilli sauce with Italian herbs."
+  },
+  {
+    "id": 29,
+    "name": "Pesto Pasta",
+    "restaurant": "Pasta Piazza",
+    "restaurantId": 10,
+    "cuisine": "Italian",
+    "price": 319,
+    "rating": 4.6,
+    "time": "25-30 min",
+    "moods": [
+      "comfort",
+      "healthy"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Fresh"
+    ],
+    "img": "https://images.unsplash.com/photo-1556761223-4c4282c73f77?auto=format&fit=crop&w=900&q=85",
+    "desc": "Pasta tossed in basil pesto with herbs and parmesan."
+  },
+  {
+    "id": 30,
+    "name": "Garlic Bread",
+    "restaurant": "Pasta Piazza",
+    "restaurantId": 10,
+    "cuisine": "Italian",
+    "price": 149,
+    "rating": 4.5,
+    "time": "15-20 min",
+    "moods": [
+      "quick",
+      "comfort",
+      "party"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Side Favourite"
+    ],
+    "img": "https://images.unsplash.com/photo-1573140401552-3fab0b24306f?auto=format&fit=crop&w=900&q=85",
+    "desc": "Toasted garlic bread with herbs and melted cheese."
+  },
+  {
+    "id": 31,
+    "name": "Veg Cheese Sandwich",
+    "restaurant": "Chai & Co.",
+    "restaurantId": 11,
+    "cuisine": "Fast Food",
+    "price": 149,
+    "rating": 4.5,
+    "time": "10-15 min",
+    "moods": [
+      "quick",
+      "comfort"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Quick Bite"
+    ],
+    "img": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=85",
+    "desc": "Toasted sandwich loaded with vegetables, cheese and sauce."
+  },
+  {
+    "id": 32,
+    "name": "Masala Chai",
+    "restaurant": "Chai & Co.",
+    "restaurantId": 11,
+    "cuisine": "Cafe",
+    "price": 79,
+    "rating": 4.7,
+    "time": "10-15 min",
+    "moods": [
+      "comfort",
+      "quick"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Tea Time"
+    ],
+    "img": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=900&q=85",
+    "desc": "Aromatic Indian tea brewed with milk, ginger and spices."
+  },
+  {
+    "id": 33,
+    "name": "Cold Coffee",
+    "restaurant": "Chai & Co.",
+    "restaurantId": 11,
+    "cuisine": "Cafe",
+    "price": 129,
+    "rating": 4.6,
+    "time": "10-15 min",
+    "moods": [
+      "sweet",
+      "quick"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Chilled"
+    ],
+    "img": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=85",
+    "desc": "Creamy chilled coffee blended with milk and sweetness."
+  },
+  {
+    "id": 34,
+    "name": "Cheese Maggi",
+    "restaurant": "Coastal Curry",
+    "restaurantId": 12,
+    "cuisine": "Cafe",
+    "price": 119,
+    "rating": 4.5,
+    "time": "10-15 min",
+    "moods": [
+      "comfort",
+      "quick"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Student Pick"
+    ],
+    "img": "https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?auto=format&fit=crop&w=900&q=85",
+    "desc": "Hot noodles tossed with vegetables and melted cheese."
+  },
+  {
+    "id": 35,
+    "name": "Fish Curry Rice",
+    "restaurant": "Coastal Curry",
+    "restaurantId": 12,
+    "cuisine": "South Indian",
+    "price": 299,
+    "rating": 4.7,
+    "time": "30-35 min",
+    "moods": [
+      "comfort",
+      "spicy"
+    ],
+    "diet": "nonveg",
+    "tags": [
+      "Coastal Special"
+    ],
+    "img": "images/fish-curry.jpg",
+    "desc": "Tender fish in a fragrant coastal curry served with rice."
+  },
+  {
+    "id": 36,
+    "name": "Coconut Prawn Curry",
+    "restaurant": "Coastal Curry",
+    "restaurantId": 12,
+    "cuisine": "South Indian",
+    "price": 349,
+    "rating": 4.6,
+    "time": "30-35 min",
+    "moods": [
+      "spicy",
+      "party"
+    ],
+    "diet": "nonveg",
+    "tags": [
+      "Chef Special"
+    ],
+    "img": "https://www.scrumptiously.com/wp-content/uploads/2023/02/CoconutPrawnCurry.webp",
+    "desc": "Prawns simmered in creamy coconut curry with coastal spices."
+  },
+  {
+    "id": 37,
+    "name": "Lemon Rice",
+    "restaurant": "Rolls Republic",
+    "restaurantId": 13,
+    "cuisine": "South Indian",
+    "price": 139,
+    "rating": 4.5,
+    "time": "15-20 min",
+    "moods": [
+      "healthy",
+      "quick"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Light Meal"
+    ],
+    "img": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=85",
+    "desc": "Fluffy rice tempered with lemon, peanuts and curry leaves."
+  },
+  {
+    "id": 38,
+    "name": "Paneer Kathi Roll",
+    "restaurant": "Rolls Republic",
+    "restaurantId": 13,
+    "cuisine": "Fast Food",
+    "price": 199,
+    "rating": 4.5,
+    "time": "15-20 min",
+    "moods": [
+      "quick",
+      "comfort"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Street Favourite"
+    ],
+    "img": "https://www.indianhealthyrecipes.com/wp-content/uploads/2024/02/paneer-kathi-roll-recipe.jpg",
+    "desc": "Spiced paneer, onions and chutney wrapped in a soft paratha."
+  },
+  {
+    "id": 39,
+    "name": "Chicken Seekh Roll",
+    "restaurant": "Rolls Republic",
+    "restaurantId": 13,
+    "cuisine": "Fast Food",
+    "price": 229,
+    "rating": 4.6,
+    "time": "15-20 min",
+    "moods": [
+      "spicy",
+      "quick"
+    ],
+    "diet": "nonveg",
+    "tags": [
+      "Popular"
+    ],
+    "img": "https://th.bing.com/th/id/R.37e9a2d562177e0ee80269d683c07ba1?rik=zBvQEZY%2buZlQDA&riu=http%3a%2f%2f4.bp.blogspot.com%2f-QpnZv6Mt2kw%2fVgOFEg25fAI%2fAAAAAAAAAww%2fM-Sg4KkSr_k%2fs1600%2fchicken-seekh-roll.jpg&ehk=KZ26w9ZqUP7ATg12Hfty5weERXV7lwcpD%2b36Bs1OQP0%3d&risl=&pid=ImgRaw&r=0",
+    "desc": "Juicy chicken seekh, onions and sauces wrapped in a flaky roll."
+  },
+  {
+    "id": 40,
+    "name": "Cheese Corn Roll",
+    "restaurant": "The Biryani House",
+    "restaurantId": 14,
+    "cuisine": "Fast Food",
+    "price": 179,
+    "rating": 4.4,
+    "time": "15-20 min",
+    "moods": [
+      "quick",
+      "party"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Veg Favourite"
+    ],
+    "img": "https://orders.popskitchen.in/storage/2024/09/image-304.png",
+    "desc": "Sweet corn and cheese rolled with herbs and creamy sauce."
+  },
+  {
+    "id": 41,
+    "name": "Mutton Biryani",
+    "restaurant": "The Biryani House",
+    "restaurantId": 14,
+    "cuisine": "Biryani",
+    "price": 349,
+    "rating": 4.8,
+    "time": "30-35 min",
+    "moods": [
+      "comfort",
+      "spicy",
+      "party"
+    ],
+    "diet": "nonveg",
+    "tags": [
+      "Signature"
+    ],
+    "img": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=900&q=85",
+    "desc": "Long-grain basmati rice layered with tender mutton and spices."
+  },
+  {
+    "id": 42,
+    "name": "Chicken 65 Biryani",
+    "restaurant": "The Biryani House",
+    "restaurantId": 14,
+    "cuisine": "Biryani",
+    "price": 299,
+    "rating": 4.7,
+    "time": "25-30 min",
+    "moods": [
+      "spicy",
+      "party"
+    ],
+    "diet": "nonveg",
+    "tags": [
+      "Hot Favourite"
+    ],
+    "img": "https://cravingfoodies.com/wp-content/uploads/2024/10/WhatsApp-Image-2024-10-17-at-10.59.45-AM-1024x585.jpeg",
+    "desc": "Fragrant biryani topped with crispy spicy chicken 65."
+  },
+  {
+    "id": 43,
+    "name": "Veg Dum Biryani",
+    "restaurant": "Dilli Tadka",
+    "restaurantId": 15,
+    "cuisine": "Biryani",
+    "price": 229,
+    "rating": 4.6,
+    "time": "25-30 min",
+    "moods": [
+      "comfort",
+      "healthy"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Veg Special"
+    ],
+    "img": "https://images.unsplash.com/photo-1599043513900-ed6fe01d3833?auto=format&fit=crop&w=900&q=85",
+    "desc": "Aromatic basmati rice slow-cooked with vegetables and spices."
+  },
+  {
+    "id": 44,
+    "name": "Aloo Tikki Chaat",
+    "restaurant": "Dilli Tadka",
+    "restaurantId": 15,
+    "cuisine": "Fast Food",
+    "price": 99,
+    "rating": 4.5,
+    "time": "10-15 min",
+    "moods": [
+      "quick",
+      "spicy",
+      "party"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Street Favourite"
+    ],
+    "img": "https://tse1.mm.bing.net/th/id/OIP.IoX3gNJ3FzsYGnen21yX0wHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "desc": "Crispy potato patties topped with yoghurt, chutneys and spices."
+  },
+  {
+    "id": 45,
+    "name": "Chole Bhature",
+    "restaurant": "Dilli Tadka",
+    "restaurantId": 15,
+    "cuisine": "North Indian",
+    "price": 179,
+    "rating": 4.7,
+    "time": "20-25 min",
+    "moods": [
+      "comfort",
+      "spicy"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Popular"
+    ],
+    "img": "https://static.vecteezy.com/system/resources/previews/015/933/726/large_2x/chole-bhature-is-a-north-indian-food-dish-a-combination-of-chana-masala-and-bhatura-or-puri-free-photo.jpg",
+    "desc": "Fluffy bhature served with spicy chickpea curry."
+  },
+  {
+    "id": 46,
+    "name": "Pav Bhaji",
+    "restaurant": "Sushi Sakura",
+    "restaurantId": 16,
+    "cuisine": "Fast Food",
+    "price": 149,
+    "rating": 4.6,
+    "time": "15-20 min",
+    "moods": [
+      "comfort",
+      "quick"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Classic"
+    ],
+    "img": "https://www.cubesnjuliennes.com/wp-content/uploads/2020/07/Instant-Pot-Mumbai-Pav-Bhaji-Recipe.jpg",
+    "desc": "Buttery toasted pav served with spicy vegetable bhaji."
+  },
+  {
+    "id": 47,
+    "name": "Salmon Sushi Roll",
+    "restaurant": "Sushi Sakura",
+    "restaurantId": 16,
+    "cuisine": "Japanese",
+    "price": 399,
+    "rating": 4.7,
+    "time": "30-35 min",
+    "moods": [
+      "healthy",
+      "party"
+    ],
+    "diet": "nonveg",
+    "tags": [
+      "Premium"
+    ],
+    "img": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=900&q=85",
+    "desc": "Fresh salmon and seasoned rice rolled with crisp vegetables."
+  },
+  {
+    "id": 48,
+    "name": "Veg California Roll",
+    "restaurant": "Sushi Sakura",
+    "restaurantId": 16,
+    "cuisine": "Japanese",
+    "price": 329,
+    "rating": 4.6,
+    "time": "30-35 min",
+    "moods": [
+      "healthy",
+      "quick"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Fresh"
+    ],
+    "img": "https://tse4.mm.bing.net/th/id/OIP.A8eT8G6whr4NWeLgIDR1CQHaF7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "desc": "Seasoned rice, avocado and crunchy vegetables in a sushi roll."
+  },
+  {
+    "id": 49,
+    "name": "Teriyaki Chicken Bowl",
+    "restaurant": "The Healthy Fork",
+    "restaurantId": 17,
+    "cuisine": "Japanese",
+    "price": 349,
+    "rating": 4.7,
+    "time": "25-30 min",
+    "moods": [
+      "healthy",
+      "comfort"
+    ],
+    "diet": "nonveg",
+    "tags": [
+      "Balanced"
+    ],
+    "img": "https://simplehomeedit.com/wp-content/uploads/2021/04/Chicken-Teriyaki-Bowl-Recipe.webp",
+    "desc": "Grilled chicken glazed with teriyaki sauce, rice and vegetables."
+  },
+  {
+    "id": 50,
+    "name": "Quinoa Power Bowl",
+    "restaurant": "The Healthy Fork",
+    "restaurantId": 17,
+    "cuisine": "Healthy",
+    "price": 279,
+    "rating": 4.7,
+    "time": "15-20 min",
+    "moods": [
+      "healthy",
+      "quick"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Protein Rich"
+    ],
+    "img": "https://tse3.mm.bing.net/th/id/OIP.VKPTTpGIKLG3c7y-MPIHUgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "desc": "Quinoa, roasted vegetables, greens and seeds with dressing."
+  },
+  {
+    "id": 51,
+    "name": "Avocado Toast",
+    "restaurant": "The Healthy Fork",
+    "restaurantId": 17,
+    "cuisine": "Healthy",
+    "price": 229,
+    "rating": 4.6,
+    "time": "10-15 min",
+    "moods": [
+      "healthy",
+      "quick"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Fresh"
+    ],
+    "img": "https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?auto=format&fit=crop&w=900&q=85",
+    "desc": "Toasted bread topped with creamy avocado, seeds and herbs."
+  },
+  {
+    "id": 52,
+    "name": "Fruit & Granola Bowl",
+    "restaurant": "Frost & Whisk",
+    "restaurantId": 18,
+    "cuisine": "Healthy",
+    "price": 199,
+    "rating": 4.8,
+    "time": "10-15 min",
+    "moods": [
+      "healthy",
+      "sweet",
+      "quick"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Fresh"
+    ],
+    "img": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=85",
+    "desc": "Seasonal fruit, crunchy granola and yoghurt."
+  },
+  {
+    "id": 53,
+    "name": "Classic Vanilla Scoop",
+    "restaurant": "Frost & Whisk",
+    "restaurantId": 18,
+    "cuisine": "Desserts",
+    "price": 119,
+    "rating": 4.7,
+    "time": "10-15 min",
+    "moods": [
+      "sweet"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Classic"
+    ],
+    "img": "https://thumbs.dreamstime.com/b/classic-vanilla-ice-cream-scoops-glass-dessert-cup-classic-presentation-vanilla-ice-cream-scoops-elegantly-served-339409260.jpg",
+    "desc": "Smooth creamy vanilla ice cream served chilled."
+  },
+  {
+    "id": 54,
+    "name": "Brownie Sundae",
+    "restaurant": "Frost & Whisk",
+    "restaurantId": 18,
+    "cuisine": "Desserts",
+    "price": 199,
+    "rating": 4.9,
+    "time": "15-20 min",
+    "moods": [
+      "sweet",
+      "party",
+      "comfort"
+    ],
+    "diet": "veg",
+    "tags": [
+      "Must Try"
+    ],
+    "img": "https://tse1.mm.bing.net/th/id/OIP.TazQx6yLkZeq8sNzYStaAwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "desc": "Warm chocolate brownie topped with ice cream and chocolate sauce."
+  }
+]

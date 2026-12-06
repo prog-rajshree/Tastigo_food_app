@@ -1,0 +1,30 @@
+{
+  "name": "tastigo",
+  "version": "1.0.0",
+  "description": "Tastigo - mood & budget based food ordering (MERN-style: MongoDB, Express, Node; vanilla JS frontend)",
+  "main": "server/src/server.js",
+  "scripts": {
+    "start": "node server/src/server.js",
+    "dev": "node --watch server/src/server.js",
+    "seed": "node server/src/seed/seed.js",
+    "test": "node --test --test-concurrency=1 server/tests/api.test.js server/tests/groups.test.js"
+  },
+  "engines": { "node": ">=18.18" },
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.6",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.5.0",
+    "morgan": "^1.10.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0"
+  }
+}
